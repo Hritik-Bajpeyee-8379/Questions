@@ -1,0 +1,2 @@
+ Implement a counter app in React where a number increases by 1 each time a button is
+ clicked.

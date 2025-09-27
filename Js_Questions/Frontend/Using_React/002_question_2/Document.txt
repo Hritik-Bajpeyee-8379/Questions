@@ -1,0 +1,1 @@
+Build a UserCard React component that accepts name and age as props and displays them in a styled card.

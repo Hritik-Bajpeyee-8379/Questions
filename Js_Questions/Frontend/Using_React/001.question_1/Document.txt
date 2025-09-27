@@ -1,0 +1,1 @@
+Create a React component that displays a simple "Hello, World!" message.

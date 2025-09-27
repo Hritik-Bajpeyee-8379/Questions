@@ -1,0 +1,2 @@
+ Use a switch statement to map a number (1–4) to a season (1=Spring,
+ 2=Summer, 3=Autumn, 4=Winter) and log the season.

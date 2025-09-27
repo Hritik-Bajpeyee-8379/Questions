@@ -1,0 +1,2 @@
+Ternary Operator: Use the ternary operator to set a variable msg to "Adult" if age >= 18, or 
+"Minor" otherwise.

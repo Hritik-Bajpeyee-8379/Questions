@@ -1,0 +1,2 @@
+ Make a functional React component with a button that toggles between displaying "ON"
+ and "OFF" when clicked.
